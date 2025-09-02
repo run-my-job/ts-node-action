@@ -1,13 +1,9 @@
 name: panvimdoc
 
-on:
-  push:
-    branches:
-      - master
-
+on: push
 jobs:
   docs:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     name: pandoc to vimdoc
     steps:
       - uses: actions/checkout@v2
